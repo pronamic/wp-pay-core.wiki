@@ -1,0 +1,39 @@
+## Composer update packages
+
+`composer update`
+
+## Composer check outdated packages
+
+`composer outdated`
+
+## Composer install packages
+
+`composer install`
+
+## Node.js update packages
+
+`npm update`
+
+## Node.js check updates
+
+`ncu`
+
+## Node.js install pacakges
+
+`npm install`
+
+## Update version numbers
+
+`package.json`
+
+## Update changelog
+
+`CHANGELOGD.md`
+
+## Git Flow Release
+
+_Use SourceTree_
+
+## Publish Node.js package (optional)
+
+`npm publish --access public`
