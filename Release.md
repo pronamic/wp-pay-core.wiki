@@ -37,6 +37,10 @@
 
 `CHANGELOGD.md`
 
+## Validate
+
+`grunt`
+
 ## Git Flow Release
 
 _Use SourceTree_
