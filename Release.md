@@ -1,33 +1,39 @@
-## Composer update packages
+## Composer
+
+### Composer update packages
 
 `composer update`
 
-## Composer check outdated packages
+### Composer check outdated packages
 
 `composer outdated`
 
-## Composer install packages
+### Composer install packages
 
 `composer install`
 
-## Node.js update packages
+## Node.js
+
+### Node.js update packages
 
 `npm update`
 
-## Node.js check updates
+### Node.js check updates
 
 `ncu`
 
-## Node.js install pacakges
+### Node.js install pacakges
 
 `npm install`
 
-## Update version numbers
+## Other
+
+### Update version numbers
 
 `package.json`
 `@version`
 
-## Update changelog
+### Update changelog
 
 `CHANGELOGD.md`
 
