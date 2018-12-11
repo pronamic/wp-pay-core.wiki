@@ -1,5 +1,9 @@
 ## Composer
 
+### Composer check for `dev-* as` usage in `composer.json`
+
+`composer.json`
+
 ### Composer update packages
 
 `composer update`
