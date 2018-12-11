@@ -25,6 +25,7 @@
 ## Update version numbers
 
 `package.json`
+`@version`
 
 ## Update changelog
 
