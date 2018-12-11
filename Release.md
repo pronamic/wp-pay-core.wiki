@@ -35,7 +35,7 @@
 
 ### Update changelog
 
-`CHANGELOGD.md`
+`CHANGELOG.md`
 
 ## Validate
 
