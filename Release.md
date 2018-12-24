@@ -16,6 +16,10 @@
 
 `composer install`
 
+### Use `roots/wordpress`
+
+https://roots.io/announcing-the-roots-wordpress-composer-package/
+
 ## Node.js
 
 ### Node.js update packages
